@@ -1,6 +1,6 @@
 # TinyMacro
 
-Tinymacro is the first ever macro recorder/player for android that has near 1:1 precision with the recorded macro. It tries it's best to capture the feeling of desktop macro recorder/players by using Shizuku as the backend. But it should be kept in mind that no Android macro recorder/player can truly mimic the feel of desktop macro recorder/players.
+Tinymacro is the **first ever** macro recorder/player for android that has near 1:1 precision with the recorded macro. It tries it's best to capture the feeling of desktop macro recorder/players by using Shizuku as the backend. But it should be kept in mind that no Android macro recorder/player can truly mimic the feel of desktop macro recorder/players.
 
 ## Current State
 
