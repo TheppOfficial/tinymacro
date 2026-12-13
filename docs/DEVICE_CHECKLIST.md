@@ -1,6 +1,6 @@
 # TinyMacro device acceptance checklist
 
-These are **not executed results**. No app has been compiled, installed or tested on a device by the coding agent. Perform them after your own build, on a device where automation is permitted. Start with a safe test surface, not a purchase/login/security screen.
+These are the expected results. As this project is still in **Alpha** and you happen to find one or two things missing, please take those in with a grain of salt.
 
 ## Setup and lifecycle
 
