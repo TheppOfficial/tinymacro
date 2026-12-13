@@ -1,16 +1,16 @@
 # TinyMacro
 
-Android touch macro recorder/player for personal sideloading.
+Tinymacro is the first ever macro recorder/player for android that has near 1:1 precision with the recorded macro. It tries it's best to capture the feeling of desktop macro recorder/players by using Shizuku as the backend. But it should be kept in mind that no Android macro recorder/player can truly mimic the feel of desktop macro recorder/players.
 
-- **App name:** TinyMacro
-- **Application ID:** `com.thepp.tinymacro`
-- **UI:** a draggable floating dashboard; the launcher is only a permission/setup dialog
-- **Privilege provider:** Shizuku — no Accessibility service
-- **Storage:** app-private internal storage, `files/scripts/*.tinymacro`
+## Current State
 
-## Source-only delivery
+Currently this app is in **Alpha** state so expect bugs and errors while using this app.
 
-**No Android build, compilation, installation, emulator run, or device test has been performed.** You will compile the project yourself. The Gradle wrapper is included as standard build tooling; it is not an APK or a compiled TinyMacro application. No Gradle command has been executed during implementation.
+***Please note:** Currently the safety overlay feature is broken. So **please** do not bug report for that.*
+
+## Compiling app
+
+The Gradle wrapper is included as standard build tooling; it is not an APK or a compiled TinyMacro application.
 
 Build configuration:
 
@@ -61,29 +61,4 @@ There are unavoidable boundaries:
 - Shizuku must be restarted after reboot in non-root mode. If it disappears mid-operation, recording stops and available events are saved as partial; playback stops with an error.
 - If an atomic save itself fails, the previous script is preserved and the process-only capture journal is discarded; journals are not presented as recoverable scripts after a process restart.
 
-Read [`docs/DEVICE_CHECKLIST.md`](docs/DEVICE_CHECKLIST.md) for the on-device acceptance checks that remain to be performed after you compile.
-
-## Source layout
-
-- `app/src/main/java/com/thepp/tinymacro/MainActivity.kt` — dialog-only setup entry point.
-- `.../overlay/` — service-owned floating dashboard, script and settings dialogs.
-- `.../service/` — explicit foreground lifetime and silent notification.
-- `.../engine/` — one-operation session state, timing, pause/stop and partial-save handling.
-- `.../shizuku/` and `app/src/main/aidl/` — privileged touch capture/playback and IPC.
-- `.../data/` — versioned compact `.tinymacro` codec and private script storage.
-- `app/src/test/` — regression test source for you to run later.
-- `tools/check-source.mjs` — dependency-free, **non-compiling** consistency checks.
-- `CONTEXT.txt` — concise resumable status, checks and limitations.
-
-Run the static checker with `node tools/check-source.mjs`. It inspects XML structure/resource references, declared components/permissions, UI contract presence, wrapper checksum and absence of app artifacts. It is **not** an Android/Kotlin/AIDL compile, a lint substitute, or proof of device behavior. JUnit test sources have not been executed.
-
-## Evidence behind the design
-
-- [Shizuku API and UserService guide](https://github.com/RikkaApps/Shizuku-API)
-- [Android getevent documentation](https://source.android.com/docs/core/interaction/input/getevent)
-- [Android touch device protocol/calibration](https://source.android.com/docs/core/interaction/input/touch-devices)
-- [Linux multi-touch protocol](https://www.kernel.org/doc/html/latest/input/multi-touch-protocol.html)
-- [AOSP shell SELinux policy](https://android.googlesource.com/platform/system/sepolicy/+/refs/heads/main/private/shell.te)
-- [AOSP InputShellCommand](https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/services/core/java/com/android/server/input/InputShellCommand.java)
-
-`input tap` and `input swipe` cannot preserve arbitrary multi-touch or curved trajectories. That is why they are not an acceptable high-fidelity replay backend here.
+Read [`docs/DEVICE_CHECKLIST.md`](docs/DEVICE_CHECKLIST.md) for the on-device acceptance checks.
