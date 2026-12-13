@@ -1,0 +1,183 @@
+-- Merging decision tree log ---
+provider#rikka.shizuku.ShizukuProvider
+INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:33:9-39:82
+	android:enabled
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:36:13-35
+	android:authorities
+		INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:35:13-59
+	android:multiprocess
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:38:13-41
+	android:exported
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:37:13-36
+	android:permission
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:39:13-79
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:34:13-57
+manifest
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:2:1-51:12
+INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:2:1-51:12
+INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:2:1-51:12
+INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:2:1-51:12
+MERGED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:2:1-33:12
+MERGED from [dev.rikka.shizuku:provider:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/c40af9e7d6e7c14600c9ce52ac4acbd0/transformed/provider-13.1.5/AndroidManifest.xml:2:1-16:12
+MERGED from [dev.rikka.shizuku:api:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/cc640832115c70a3aef0326f4076ed28/transformed/api-13.1.5/AndroidManifest.xml:2:1-7:12
+MERGED from [dev.rikka.shizuku:shared:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/cd532e70d6664e24dda58da080e7a4c8/transformed/shared-13.1.5/AndroidManifest.xml:2:1-7:12
+MERGED from [dev.rikka.shizuku:aidl:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/fe08a67a03baf43de4d2930ebf969267/transformed/aidl-13.1.5/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:3:5-78
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:3:22-75
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:4:5-77
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:4:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:5:5-89
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:5:22-86
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:6:5-77
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:6:22-74
+uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:7:5-95
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:7:22-92
+queries
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:9:5-11:15
+MERGED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:8:5-10:15
+MERGED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:8:5-10:15
+package#moe.shizuku.privileged.api
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:10:9-62
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:10:18-59
+application
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:13:5-50:19
+INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:13:5-50:19
+MERGED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:12:5-31:19
+MERGED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:12:5-31:19
+MERGED from [dev.rikka.shizuku:provider:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/c40af9e7d6e7c14600c9ce52ac4acbd0/transformed/provider-13.1.5/AndroidManifest.xml:10:5-14:19
+MERGED from [dev.rikka.shizuku:provider:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/c40af9e7d6e7c14600c9ce52ac4acbd0/transformed/provider-13.1.5/AndroidManifest.xml:10:5-14:19
+	android:extractNativeLibs
+		INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml
+	android:supportsRtl
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:18:9-35
+	android:label
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:17:9-41
+	tools:ignore
+		ADDED from [dev.rikka.shizuku:provider:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/c40af9e7d6e7c14600c9ce52ac4acbd0/transformed/provider-13.1.5/AndroidManifest.xml:10:18-69
+	android:icon
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:16:9-43
+	android:allowBackup
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:15:9-36
+	android:theme
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:19:9-47
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:14:9-45
+activity#com.thepp.tinymacro.MainActivity
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:20:9-30:20
+	android:excludeFromRecents
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:23:13-46
+	android:launchMode
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:24:13-44
+	android:exported
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:22:13-36
+	android:theme
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:25:13-60
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:21:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:26:13-29:29
+action#android.intent.action.MAIN
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:27:17-69
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:27:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:28:17-77
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:28:27-74
+service#com.thepp.tinymacro.service.MacroRuntimeService
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:41:9-49:19
+	android:exported
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:43:13-37
+	android:stopWithTask
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:44:13-41
+	android:foregroundServiceType
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:45:13-55
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:42:13-56
+property#android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE
+ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:46:13-48:194
+	android:value
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:48:17-191
+	android:name
+		ADDED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml:47:17-76
+uses-sdk
+INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml
+INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml
+MERGED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:5:5-44
+MERGED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:5:5-44
+MERGED from [dev.rikka.shizuku:provider:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/c40af9e7d6e7c14600c9ce52ac4acbd0/transformed/provider-13.1.5/AndroidManifest.xml:6:5-44
+MERGED from [dev.rikka.shizuku:provider:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/c40af9e7d6e7c14600c9ce52ac4acbd0/transformed/provider-13.1.5/AndroidManifest.xml:6:5-44
+MERGED from [dev.rikka.shizuku:api:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/cc640832115c70a3aef0326f4076ed28/transformed/api-13.1.5/AndroidManifest.xml:5:5-44
+MERGED from [dev.rikka.shizuku:api:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/cc640832115c70a3aef0326f4076ed28/transformed/api-13.1.5/AndroidManifest.xml:5:5-44
+MERGED from [dev.rikka.shizuku:shared:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/cd532e70d6664e24dda58da080e7a4c8/transformed/shared-13.1.5/AndroidManifest.xml:5:5-44
+MERGED from [dev.rikka.shizuku:shared:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/cd532e70d6664e24dda58da080e7a4c8/transformed/shared-13.1.5/AndroidManifest.xml:5:5-44
+MERGED from [dev.rikka.shizuku:aidl:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/fe08a67a03baf43de4d2930ebf969267/transformed/aidl-13.1.5/AndroidManifest.xml:5:5-44
+MERGED from [dev.rikka.shizuku:aidl:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/fe08a67a03baf43de4d2930ebf969267/transformed/aidl-13.1.5/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/AndroidManifest.xml
+package#com.nullij.androidcodestudio
+ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:9:9-64
+	android:name
+		ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:9:18-61
+provider#com.nullij.androidcodestudio.logging.provider.DebugLogBridgeInitProvider
+ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:15:9-19:39
+	android:authorities
+		ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:17:13-79
+	android:exported
+		ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:18:13-37
+	android:initOrder
+		ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:19:13-36
+	android:name
+		ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:16:13-100
+meta-data#logbridge.host
+ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:22:9-24:60
+	android:value
+		ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:24:13-57
+	android:name
+		ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:23:13-42
+meta-data#logbridge.service
+ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:25:9-27:90
+	android:value
+		ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:27:13-87
+	android:name
+		ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:26:13-45
+meta-data#logbridge.token
+ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:28:9-30:51
+	android:value
+		ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:30:13-48
+	android:name
+		ADDED from [acslogger.aar] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/81ad18e88f2d5ad1449a8eeb102e5bf7/transformed/acslogger/AndroidManifest.xml:29:13-43
+uses-permission#moe.shizuku.manager.permission.API_V23
+ADDED from [dev.rikka.shizuku:provider:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/c40af9e7d6e7c14600c9ce52ac4acbd0/transformed/provider-13.1.5/AndroidManifest.xml:8:5-78
+	android:name
+		ADDED from [dev.rikka.shizuku:provider:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/c40af9e7d6e7c14600c9ce52ac4acbd0/transformed/provider-13.1.5/AndroidManifest.xml:8:22-75
+meta-data#moe.shizuku.client.V3_SUPPORT
+ADDED from [dev.rikka.shizuku:provider:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/c40af9e7d6e7c14600c9ce52ac4acbd0/transformed/provider-13.1.5/AndroidManifest.xml:11:9-13:36
+	android:value
+		ADDED from [dev.rikka.shizuku:provider:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/c40af9e7d6e7c14600c9ce52ac4acbd0/transformed/provider-13.1.5/AndroidManifest.xml:13:13-33
+	android:name
+		ADDED from [dev.rikka.shizuku:provider:13.1.5] /data/data/com.acside/files/home/.gradle/caches/9.0.0/transforms/c40af9e7d6e7c14600c9ce52ac4acbd0/transformed/provider-13.1.5/AndroidManifest.xml:12:13-57

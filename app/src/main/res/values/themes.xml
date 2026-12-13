@@ -1,0 +1,38 @@
+<resources>
+    <style name="Theme.TinyMacro" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#A6C2FF</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:colorControlNormal">#A6B3C8</item>
+        <item name="android:colorControlActivated">#A6C2FF</item>
+    </style>
+
+    <!-- The launcher only supplies a token for onboarding dialogs, never an opaque home screen. -->
+    <style name="Theme.TinyMacro.Launcher" parent="Theme.TinyMacro">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+
+    <style name="Theme.TinyMacro.Dialog" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#A6C2FF</item>
+        <item name="android:textColorPrimary">#F2F5FB</item>
+        <item name="android:textColorSecondary">#A6B3C8</item>
+        <item name="android:colorControlNormal">#A6B3C8</item>
+        <item name="android:colorControlActivated">#A6C2FF</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowMinWidthMajor">0dp</item>
+        <item name="android:windowMinWidthMinor">0dp</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+</resources>

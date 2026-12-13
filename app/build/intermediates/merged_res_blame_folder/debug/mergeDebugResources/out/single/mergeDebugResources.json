@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_code_xml.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_code_xml.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_stat_tinymacro.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_stat_tinymacro.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_settings.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_stop.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_stop.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_radio_button_checked.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_radio_button_checked.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_pause.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_pause.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_resume.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_resume.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_bg_status.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/bg_status.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_circle.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_circle.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_play_arrow.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_play_arrow.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_launcher_background.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_stop_blank.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_stop_blank.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.thepp.tinymacro.app-debug-4:/drawable_ic_close.xml.flat",
+        "source": "com.thepp.tinymacro.app-main-6:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_play.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_ic_play_failed.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/ic_play_failed.xml"
+    },
+    {
+        "merged": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-debug-4:/drawable_bg_overlay_panel.xml.flat",
+        "source": "/data/data/com.acside/files/home/.gradle/daemon/9.0.0/com.thepp.tinymacro.app-main-6:/drawable/bg_overlay_panel.xml"
+    }
+]

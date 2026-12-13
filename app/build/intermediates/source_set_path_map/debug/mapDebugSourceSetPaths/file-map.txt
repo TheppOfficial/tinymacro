@@ -1,0 +1,8 @@
+com.thepp.tinymacro.app-pngs-0 /storage/emulated/0/AndroidCSProjects/tinymacro/app/build/generated/res/pngs/debug
+com.thepp.tinymacro.app-resValues-1 /storage/emulated/0/AndroidCSProjects/tinymacro/app/build/generated/res/resValues/debug
+com.thepp.tinymacro.app-updated_navigation_xml-2 /storage/emulated/0/AndroidCSProjects/tinymacro/app/build/generated/updated_navigation_xml/debug
+com.thepp.tinymacro.app-packageDebugResources-3 /storage/emulated/0/AndroidCSProjects/tinymacro/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.thepp.tinymacro.app-packageDebugResources-4 /storage/emulated/0/AndroidCSProjects/tinymacro/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.thepp.tinymacro.app-debug-5 /storage/emulated/0/AndroidCSProjects/tinymacro/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.thepp.tinymacro.app-debug-6 /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/debug/res
+com.thepp.tinymacro.app-main-7 /storage/emulated/0/AndroidCSProjects/tinymacro/app/src/main/res
